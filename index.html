@@ -3,12 +3,22 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gaurika Gupta – Mathematics Student & ML Engineer | Portfolio</title>
-  <meta name="description" content="Mathematics student at University of Waterloo specializing in Machine Learning, Full-stack Development, and Data Science.">
+  <title>Gaurika Gupta – AI/ML & Full Stack Developer | UWaterloo Applied Math</title>
+  <meta name="description" content="Gaurika Gupta – Applied Math student at the University of Waterloo building AI/ML and full stack systems. Previously at Revvity, Definity and Kal Polymers.">
   <meta name="author" content="Gaurika Gupta">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gaurika Gupta – AI/ML & Full Stack Developer">
+  <meta property="og:description" content="UWaterloo Applied Math student. AI agents, ML models and full stack apps shipped at Revvity, Definity and Kal Polymers.">
+  <meta property="og:url" content="https://gaurika-g.github.io/Gaurika-Portfolio-website/">
+  <meta property="og:image" content="https://gaurika-g.github.io/Gaurika-Portfolio-website/images/Gaurika%20headshot%20LinkedIn%20pic.jpg">
+  <link rel="canonical" href="https://gaurika-g.github.io/Gaurika-Portfolio-website/">
+  <meta name="twitter:card" content="summary">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -24,9 +34,9 @@
         <li><a href="#certifications" class="nav-link">Certifications</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <div class="hamburger">
+      <button class="hamburger" type="button" aria-label="Open menu">
         <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </div>
+      </button>
     </div>
   </nav>
 
@@ -42,12 +52,20 @@
     <div class="home-content">
       <h1>Hi, I'm <span class="highlight">Gaurika Gupta</span></h1>
       <h2>I'm a <span id="typing-text"></span></h2>
-      <p>Mathematics student at University of Waterloo with expertise in Machine Learning, Full-stack Development, and Data Science — turning complex problems into data-driven solutions.</p>
+      <p>Applied Math student at the University of Waterloo who ships production AI: parallel LLM agents, ML models and full stack apps. Most recently an <strong>AI/ML Full Stack Developer at Revvity</strong>.</p>
     </div>
     <div class="home-buttons">
-      <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
-      <a href="#about"   class="btn btn-secondary">Learn More</a>
-      <a href="https://linkedin.com/in/gaurikagupta1" target="_blank" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <ul class="hero-stats" aria-label="Highlights">
+        <li><span class="stat-num">$85K+</span><span class="stat-label">yearly savings shipped</span></li>
+        <li><span class="stat-num">96%</span><span class="stat-label">regression suite cut by ML</span></li>
+        <li><span class="stat-num">4</span><span class="stat-label">industry internships</span></li>
+      </ul>
+      <div class="home-buttons-row">
+        <a href="Gaurika-Gupta-Resume.pdf?v=3" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-file-arrow-down"></i> Resume</a>
+        <a href="https://linkedin.com/in/gaurikagupta1" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/Gaurika-G" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+        <a href="mailto:g5gupta@uwaterloo.ca" class="btn btn-secondary"><i class="fas fa-envelope"></i> Email</a>
+      </div>
     </div>
     <div class="scroll-indicator"><div class="scroll-arrow"></div></div>
   </section>
@@ -62,8 +80,8 @@
         </div>
         <div class="about-info">
           <h3>Mathematics Student & Technology Enthusiast</h3>
-          <p>I'm pursuing a <strong>Bachelor in Applied Mathematics (Machine Learning Specialization) & Statistics Double Major with a Computer Science Minor</strong> at the University of Waterloo — one of Canada's top institutions for mathematics and computer science.</p>
-          <p>My focus is on <strong>Applied Mathematics, Scientific ML, and Full-stack Engineering</strong> — combining rigorous theory with practical, high-impact software.</p>
+          <p>I'm pursuing a <strong>BMath in Applied Mathematics (Scientific Computing and Scientific ML) with Statistics and Computing minors</strong> at the University of Waterloo (Sep 2023 – Apr 2028), on the <strong>President's Scholarship of Distinction</strong> with Term Distinction in 6 of 8 terms.</p>
+          <p>Across four internships I've built LLM agent systems, trained ML models that replaced manual work, and shipped the React and FastAPI apps around them. I like problems where rigorous math meets real users.</p>
 
           <h3 class="skills-title">Technical Skills</h3>
           <div class="skills-section">
@@ -76,6 +94,8 @@
                 <span class="skill-tag">SQL</span>
                 <span class="skill-tag">JavaScript</span>
                 <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">C#</span>
+                <span class="skill-tag">Java</span>
                 <span class="skill-tag">HTML/CSS</span>
                 <span class="skill-tag">LaTeX</span>
               </div>
@@ -101,6 +121,8 @@
                 <span class="skill-tag">Pandas</span>
                 <span class="skill-tag">Matplotlib</span>
                 <span class="skill-tag">XGBoost</span>
+                <span class="skill-tag">LLM Agents</span>
+                <span class="skill-tag">Gemini API</span>
                 <span class="skill-tag">Streamlit</span>
               </div>
             </div>
@@ -119,8 +141,11 @@
             <div class="skills-column">
               <h3><i class="fas fa-cloud"></i> Cloud</h3>
               <div class="skills-list">
-                <span class="skill-tag">MS Azure</span>
-                <span class="skill-tag">AWS</span>
+                <span class="skill-tag">Azure AI Foundry</span>
+                <span class="skill-tag">AWS Lambda</span>
+                <span class="skill-tag">DynamoDB</span>
+                <span class="skill-tag">Redis</span>
+                <span class="skill-tag">Terraform</span>
                 <span class="skill-tag">SharePoint</span>
                 <span class="skill-tag">QuickSight</span>
                 <span class="skill-tag">Epicor ERP</span>
@@ -137,19 +162,49 @@
     <div class="container">
       <h2 class="section-title">Professional Experience</h2>
       <div class="scroll-controls">
-        <button class="scroll-btn scroll-left"  data-section="experience"><i class="fas fa-chevron-left"></i></button>
-        <button class="scroll-btn scroll-right" data-section="experience"><i class="fas fa-chevron-right"></i></button>
+        <button class="scroll-btn scroll-left" data-section="experience" aria-label="Scroll experience left"><i class="fas fa-chevron-left"></i></button>
+        <button class="scroll-btn scroll-right" data-section="experience" aria-label="Scroll experience right"><i class="fas fa-chevron-right"></i></button>
       </div>
       <div class="horizontal-scroll-container">
         <div class="scroll-content" id="experience-scroll">
 
-          <!-- Definity Insurance -->
+          <!-- Revvity -->
           <div class="card">
             <div class="card-header">
-              <img src="images/Definity-logo.png" alt="Definity Insurance" class="logo" style="object-fit:contain; background:#ffffff; padding:6px;"/>
+              <img src="images/Revvity-logo.png" alt="Revvity" class="logo"/>
+              <div class="card-title">
+                <h3>AI/ML Full Stack Developer</h3>
+                <p class="company-name">Revvity</p>
+                <p class="date-range">Sep 2026 – Dec 2026 · Mississauga, ON</p>
+              </div>
+              <button class="toggle-btn" aria-label="Expand"><i class="fas fa-chevron-down"></i></button>
+            </div>
+            <div class="card-tools">
+              <span class="tool-label">Tools:</span>
+              <span class="tool-tag">Azure AI Foundry</span>
+              <span class="tool-tag">Gemini API</span>
+              <span class="tool-tag">AWS Lambda</span>
+              <span class="tool-tag">FastAPI</span>
+              <span class="tool-tag">DynamoDB</span>
+              <span class="tool-tag">Redis</span>
+            </div>
+            <div class="card-body">
+              <ul>
+                <li>Built an AI product recommender running <strong>Azure AI Foundry agents in parallel</strong> across 250+ sales prospect accounts.</li>
+                <li>Moved contact loading off API Gateway onto an async worker Lambda, raising rep coverage from <strong>60 → 250 accounts</strong>.</li>
+                <li>Built a litigation hold portal backend in FastAPI and DynamoDB, saving <strong>$35K/yr</strong> and 20–25 min per legal matter.</li>
+                <li>Added Gemini API company-data enrichment to a nightly AWS ETL pipeline that scores sales prospects.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Definity Financial -->
+          <div class="card">
+            <div class="card-header">
+              <img src="images/Definity-logo.png" alt="Definity Financial" class="logo" style="object-fit:contain; background:#ffffff; padding:6px;"/>
               <div class="card-title">
                 <h3>Test Automation Developer</h3>
-                <p class="company-name">Definity Insurance Inc.</p>
+                <p class="company-name">Definity Financial</p>
                 <p class="date-range">Jan 2026 – Apr 2026 · Waterloo, ON</p>
               </div>
               <button class="toggle-btn" aria-label="Expand"><i class="fas fa-chevron-down"></i></button>
@@ -262,11 +317,37 @@
     <div class="container">
       <h2 class="section-title">Featured Projects</h2>
       <div class="scroll-controls">
-        <button class="scroll-btn scroll-left"  data-section="projects"><i class="fas fa-chevron-left"></i></button>
-        <button class="scroll-btn scroll-right" data-section="projects"><i class="fas fa-chevron-right"></i></button>
+        <button class="scroll-btn scroll-left" data-section="projects" aria-label="Scroll projects left"><i class="fas fa-chevron-left"></i></button>
+        <button class="scroll-btn scroll-right" data-section="projects" aria-label="Scroll projects right"><i class="fas fa-chevron-right"></i></button>
       </div>
       <div class="horizontal-scroll-container">
         <div class="scroll-content" id="projects-scroll">
+
+          <!-- Code-Cut -->
+          <div class="card">
+            <div class="card-header">
+              <img src="images/WiM-logo.jpeg" alt="WiM research logo" class="logo"/>
+              <div class="card-title">
+                <h3>Code-Cut: AI Code Editor</h3>
+                <p class="date-range">Apr 2026 – Present · WiM Research</p>
+              </div>
+              <button class="toggle-btn" aria-label="Expand"><i class="fas fa-chevron-down"></i></button>
+            </div>
+            <div class="card-tools">
+              <span class="tool-label">Tools:</span>
+              <span class="tool-tag">React</span>
+              <span class="tool-tag">Node.js</span>
+              <span class="tool-tag">Express</span>
+              <span class="tool-tag">Gemini API</span>
+            </div>
+            <div class="card-body">
+              <ul>
+                <li>Designed a clip-and-track interface, inspired by video editors, that limits LLM edits to the features a developer selects.</li>
+                <li>Running user studies comparing its LLM edits against <strong>Cursor</strong> on task efficiency, revision and control.</li>
+                <li>Writing research papers on the system with master's students; presented it to UWaterloo Math faculty.</li>
+              </ul>
+            </div>
+          </div>
 
           <!-- Network Traffic Anomaly Detection -->
           <div class="card">
@@ -276,7 +357,7 @@
               </div>
               <div class="card-title">
                 <h3>Network Traffic Anomaly Detection</h3>
-                <p class="date-range">Mar 2025</p>
+                <p class="date-range">Mar 2026</p>
               </div>
               <button class="toggle-btn" aria-label="Expand"><i class="fas fa-chevron-down"></i></button>
             </div>
@@ -427,8 +508,8 @@
     <div class="container">
       <h2 class="section-title">Certifications & Achievements</h2>
       <div class="scroll-controls">
-        <button class="scroll-btn scroll-left"  data-section="certifications"><i class="fas fa-chevron-left"></i></button>
-        <button class="scroll-btn scroll-right" data-section="certifications"><i class="fas fa-chevron-right"></i></button>
+        <button class="scroll-btn scroll-left" data-section="certifications" aria-label="Scroll certifications left"><i class="fas fa-chevron-left"></i></button>
+        <button class="scroll-btn scroll-right" data-section="certifications" aria-label="Scroll certifications right"><i class="fas fa-chevron-right"></i></button>
       </div>
       <div class="horizontal-scroll-container">
         <div class="scroll-content cert-grid" id="certifications-scroll">
@@ -555,7 +636,9 @@
           </div>
           <div class="form-message" id="formMessage"></div>
         </div>
-        <form id="contactForm">
+        <!-- Web3Forms access keys are meant to be public; they only allow sending to the owner's inbox. -->
+        <form id="contactForm" data-access-key="db1009af-c71e-46d2-845c-e767dc8f8d89">
+          <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"/>
           <input type="text"  name="name"    placeholder="Your Full Name" required/>
           <input type="email" name="email"   placeholder="Your Email Address" required/>
           <input type="text"  name="subject" placeholder="Subject" required/>
@@ -570,10 +653,10 @@
 
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2025 Gaurika Gupta · University of Waterloo Mathematics Student · Built with passion for math &amp; technology</p>
+      <p>&copy; 2026 Gaurika Gupta · University of Waterloo Applied Mathematics · <a href="Gaurika-Gupta-Resume.pdf?v=3" target="_blank" rel="noopener">Resume</a></p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
