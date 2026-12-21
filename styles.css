@@ -73,7 +73,17 @@ body {
 
 .home-background-image {
   position: absolute; inset: 0;
-  background: url('images/university-background.jpg') center 66% / cover no-repeat;
+  /* Pins the top of the head (47% across, 44.5% down the 4:3 photo) at
+     --face-top, just below the intro. The width is the smallest that still
+     covers the hero from that anchor. script.js measures the real --face-top. */
+  --face-top: 290px;
+  --photo-w: max(100vw, var(--face-top) / 0.334, (max(100vh, 600px) - var(--face-top)) / 0.416);
+  background-image: url('images/university-background.jpg');
+  background-repeat: no-repeat;
+  background-size: var(--photo-w) auto;
+  background-position:
+    clamp(100vw - var(--photo-w), 50vw - 0.47 * var(--photo-w), 0px)
+    calc(var(--face-top) - 0.334 * var(--photo-w));
   z-index: 1;
 }
 
@@ -615,9 +625,7 @@ section { padding: 110px 0; position: relative; }
 }
 
 @media (max-width: 768px) {
-  /* Portrait screens stack the intro over the photo's centre; drop the photo
-     so the face sits in the gap between the intro and the stats. */
-  .home-background-image { background-size: auto 100%; background-position: center 90px; }
+  .home-background-image { --face-top: 330px; }
   .hero-stats { width: 100%; padding: 0 16px; }
   .hamburger { display: flex; }
   .nav-menu {
@@ -647,7 +655,7 @@ section { padding: 110px 0; position: relative; }
   .hero-stats li { min-width: 0; flex: 1 1 0; padding: 0.5rem 0.4rem; }
   .stat-num { font-size: 1.25rem; }
   .stat-label { font-size: 0.62rem; letter-spacing: 0.02em; text-align: center; }
-  .home-background-image { background-position: center 120px; }
+  .home-background-image { --face-top: 400px; }
   .home-buttons-row { gap: 0.35rem; flex-wrap: nowrap; padding: 0 10px; }
   .home-buttons-row .btn { min-width: 0; padding: 8px 10px; font-size: 0.78rem; white-space: nowrap; }
   .card { min-width: 280px; max-width: 280px; width: 280px; }
@@ -658,5 +666,6 @@ section { padding: 110px 0; position: relative; }
 }
 
 @media (max-width: 370px) {
+  .home { min-height: 720px; }
   .home-buttons-row .btn { padding: 7px 7px; font-size: 0.72rem; }
 }

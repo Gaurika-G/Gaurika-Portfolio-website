@@ -1,4 +1,37 @@
 // ============================================================
+// START AT THE TOP ON RELOAD
+// ============================================================
+// Browsers restore the previous scroll position on reload; always show the
+// hero instead. Links straight to a section (#projects) still work.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  const toTop = () => window.scrollTo({ top: 0, behavior: 'instant' });
+  toTop();
+  window.addEventListener('load', toTop);
+}
+
+// ============================================================
+// KEEP THE HERO TEXT OFF THE FACE IN THE PHOTO
+// ============================================================
+function setupHeroPhoto() {
+  const photo = document.querySelector('.home-background-image');
+  const content = document.querySelector('.home-content');
+  const intro = content?.querySelector('p');
+  if (!photo || !intro) return;
+  const GAP = 14;
+  const place = () => {
+    // offsetTop ignores the fade-in transform, unlike getBoundingClientRect.
+    const introBottom = content.offsetTop + intro.offsetTop + intro.offsetHeight;
+    photo.style.setProperty('--face-top', `${introBottom + GAP}px`);
+  };
+  place();
+  window.addEventListener('resize', place);
+  document.fonts?.ready.then(place);
+}
+setupHeroPhoto();
+
+// ============================================================
 // TYPING EFFECT
 // ============================================================
 const typingText = document.getElementById('typing-text');
